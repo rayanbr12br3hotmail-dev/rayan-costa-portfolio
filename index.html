@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Rayan Costa, desenvolvedor iniciante em busca da primeira oportunidade profissional na tecnologia.">
+  <title>Rayan Costa | Desenvolvedor em Início de Carreira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="header" id="inicio">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Voltar ao início">
+        <span class="brand-mark">RC</span>
+        <span>Rayan Costa</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a class="nav-contact" href="#contato">Vamos conversar</a>
+      </div>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-copy">
+        <div class="availability"><span></span> Disponível para oportunidades</div>
+        <h1>Transformando <em>aprendizado</em> em experiência real.</h1>
+        <p class="hero-description">
+          Sou Rayan, desenvolvedor iniciante em busca da minha primeira oportunidade na área de tecnologia.
+          Tenho dedicação para aprender, colaborar em equipe e evoluir a cada desafio.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Ver meus projetos <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Retrato de Rayan Costa">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait">
+          <img src="rayan-costa.jpeg" alt="Retrato de Rayan Costa">
+        </div>
+        <div class="floating-card floating-card-top">
+          <strong>01</strong>
+          <span>Curso concluído<br>de JavaScript</span>
+        </div>
+        <div class="floating-card floating-card-bottom">
+          <strong>+</strong>
+          <span>HTML, CSS<br>e Node.js</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about section" id="sobre">
+      <div class="container about-grid">
+        <div class="section-label reveal">
+          <span>01</span>
+          <p>Sobre mim</p>
+        </div>
+        <div class="about-content reveal">
+          <h2>Disposto a aprender.<br><span>Pronto para contribuir.</span></h2>
+          <div class="about-text">
+            <p>
+              Estou construindo minha carreira em tecnologia com foco em desenvolvimento web.
+              Cada curso e projeto são oportunidades para transformar teoria em soluções práticas.
+            </p>
+            <p>
+              Sou uma pessoa esforçada, colaborativa e aberta a críticas. Tenho facilidade para
+              trabalhar em equipe e busco uma primeira experiência profissional onde eu possa
+              aprender com pessoas experientes e entregar resultados com responsabilidade.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div><strong>3</strong><span>tecnologias principais</span></div>
+            <div><strong>2</strong><span>projetos em destaque</span></div>
+            <div><strong>100%</strong><span>dedicação para evoluir</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="habilidades">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="section-label">
+            <span>02</span>
+            <p>Habilidades</p>
+          </div>
+          <h2>Tecnologias que estou<br><span>aprendendo e usando.</span></h2>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <div class="skill-number">01</div>
+            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>HTML & CSS</h3>
+            <p>Estrutura semântica, estilização responsiva e interfaces claras e acessíveis.</p>
+            <div class="skill-progress"><span style="--progress: 80%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-number">02</div>
+            <div class="skill-icon skill-icon-js" aria-hidden="true">JS</div>
+            <h3>JavaScript</h3>
+            <p>Lógica de programação, manipulação do DOM e fundamentos modernos da linguagem.</p>
+            <div class="skill-progress"><span style="--progress: 75%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-number">03</div>
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <h3>Node.js</h3>
+            <p>Estudos em andamento sobre ambiente JavaScript no servidor e aplicações web.</p>
+            <div class="skill-progress"><span style="--progress: 45%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-number">04</div>
+            <div class="skill-icon" aria-hidden="true">DB</div>
+            <h3>MySQL</h3>
+            <p>Conhecimentos básicos de consultas SQL, tabelas e organização de dados.</p>
+            <div class="skill-progress"><span style="--progress: 40%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projetos">
+      <div class="container">
+        <div class="section-heading projects-heading reveal">
+          <div class="section-label">
+            <span>03</span>
+            <p>Projetos</p>
+          </div>
+          <div>
+            <h2>Uma amostra do meu<br><span>trabalho na prática.</span></h2>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <a class="project-image project-image-one" href="https://rayanbr12br3hotmail-dev.github.io/projeto-ns/" target="_blank" rel="noopener noreferrer" aria-label="Ver Projeto NS">
+              <div class="browser-window">
+                <div class="browser-bar"><i></i><i></i><i></i></div>
+                <div class="project-preview preview-one">
+                  <div class="preview-sidebar"></div>
+                  <div class="preview-main">
+                    <div class="preview-pill"></div>
+                    <div class="preview-title"></div>
+                    <div class="preview-copy"></div>
+                    <div class="preview-button"></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-view">Ver projeto <b>↗</b></span>
+            </a>
+            <div class="project-info">
+              <div>
+                <p>Projeto Web · Em destaque</p>
+                <h3>Projeto NS</h3>
+              </div>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <a class="project-link" href="https://rayanbr12br3hotmail-dev.github.io/projeto-ns/" target="_blank" rel="noopener noreferrer">Acessar projeto <span>↗</span></a>
+          </article>
+
+          <article class="project-card reveal">
+            <a class="project-image project-image-two" href="https://rayanbr12br3hotmail-dev.github.io/projeto-amor/" target="_blank" rel="noopener noreferrer" aria-label="Ver Projeto Amor">
+              <div class="browser-window">
+                <div class="browser-bar"><i></i><i></i><i></i></div>
+                <div class="project-preview preview-two">
+                  <div class="preview-nav"></div>
+                  <div class="preview-hero">
+                    <div class="preview-title"></div>
+                    <div class="preview-copy"></div>
+                    <div class="preview-grid">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-view">Ver projeto <b>↗</b></span>
+            </a>
+            <div class="project-info">
+              <div>
+                <p>Projeto Web · Em destaque</p>
+                <h3>Projeto Amor</h3>
+              </div>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <a class="project-link" href="https://rayanbr12br3hotmail-dev.github.io/projeto-amor/" target="_blank" rel="noopener noreferrer">Acessar projeto <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contato">
+      <div class="container contact-inner reveal">
+        <p class="contact-kicker">Vamos trabalhar juntos?</p>
+        <h2>Tenho vontade de aprender e <span>fazer parte do seu time.</span></h2>
+        <a class="contact-button" href="mailto:rayangbrggpc@gmail.com">
+          <span>Envie uma oportunidade</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#inicio"><span class="brand-mark">RC</span><span>Rayan Costa</span></a>
+      <p>© <span id="year"></span> Rayan Costa. Todos os direitos reservados.</p>
+      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
